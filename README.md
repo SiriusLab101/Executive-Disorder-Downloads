@@ -4,10 +4,10 @@
 
 ## Latest download
 
-<!-- Update this section for each release. Replace the pending line with [Download Executive Disorder for Windows](PASTE_FILE_SHARING_URL_HERE). Test the link while signed out. -->
+<!-- For each release, update the version, link, filename, size and SHA-256 below. Test the link while signed out. -->
 **Version 1.20.1.01** · Windows 64-bit · Single-player
 
-**Download pending.** The link will appear here once the upload is complete.
+**[Download Executive Disorder for Windows via SwissTransfer](https://www.swisstransfer.com/dl/01a27114-78f3-74c4-b8d6-394ee228574a)**
 
 | File | Size |
 | --- | ---: |
@@ -39,7 +39,7 @@ The hash should match the value below. Uppercase and lowercase letters are equiv
 ## Install and launch
 
 1. Allow about **50 GB of free space** if you’re downloading and extracting on the same drive. An SSD is recommended.
-2. When the link above is live, follow it to the file host and download the entire ZIP. GitHub’s **Code → Download ZIP** contains only this guide.
+2. Follow the link under [Latest download](#latest-download) and download the entire ZIP. GitHub’s **Code → Download ZIP** contains only this guide.
 3. Right-click the downloaded file, choose **Extract All** and select a folder such as `C:\Games\Executive Disorder`. Let extraction finish before launching.
 4. Open the extracted **Windows** folder. Double-click **Executive Disorder.exe**. Keep the `CitySample` and `Engine` folders beside it. You don’t need Unreal Editor or the Epic Games Launcher.
 5. On a lower-powered laptop, try **Start in ultra low graphics.cmd** in the same folder. This starts the game at 1280 × 720 with ray tracing off and a separate graphics profile.
@@ -99,7 +99,7 @@ Use **Space** for the car’s handbrake or the boat’s brake.
 
 | Problem | What to try |
 | --- | --- |
-| Only a README appeared | Download the game from **Latest download** above when available. |
+| Only a README appeared | Download the game from [Latest download](#latest-download) above. |
 | Missing game files or launch fails | Check that the ZIP finished downloading. Extract the whole archive again into an empty folder and launch the executable in **Windows**. |
 | Windows reports a missing Visual C++ runtime | Run `Windows\Engine\Extras\Redist\en-us\vc_redist.x64.exe` from the extracted game, then try again. |
 | Stuttering or low frame rate | Turn off **Hardware ray tracing** if available, lower the preset or resolution, or try the ultra-low launcher. |
